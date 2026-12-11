@@ -11,5 +11,6 @@ int main()
 {
 	int result = sum();
 	cout << "The sum is: " << result << endl;
+	cout << "Result by Local" << endl;
 	return 0;
 }
